@@ -361,3 +361,17 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Sensitive configuration files
+appsettings.Development.json
+
+# Environment files
+.env
+.env.*
+
+# Visual Studio
+.vs/
+
+# Build outputs
+bin/
+obj/
